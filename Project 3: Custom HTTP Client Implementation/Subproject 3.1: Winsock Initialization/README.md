@@ -1,7 +1,6 @@
 Markdown
 Code
-# Sub-Project 2: Winsock TCP Connect Demo
-
+# Sub-Project 3.1: Winsock Initialization
 A minimal, self-contained example that shows how to initialize Winsock, resolve a hostname, open a TCP socket, and complete a three-way handshake to a remote host (google.com:80) on Windows.
 
 ---
